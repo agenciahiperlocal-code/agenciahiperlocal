@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#f8fafc"/>
+  <g font-family="Segoe UI, Roboto, Arial" fill="#0f172a">
+    <text x="50%" y="80" text-anchor="middle" font-size="42" font-weight="700">Casos / Testimonios</text>
+  </g>
+  <g transform="translate(120,140)" font-family="Segoe UI, Roboto, Arial" fill="#334155" font-size="24">
+    <text y="0">Claudia – Peluquería: “Ahora me llaman todos los días.”</text>
+    <text y="60">Luis – Minimarket: “Me llegan pedidos por WhatsApp.”</text>
+    <text y="120">Paola – Restaurante: “Clientes nuevos cada semana.”</text>
+    <text y="180">Carlos – Taller mecánico: “Agendo más rápido por WhatsApp.”</text>
+    <text y="240">Andrea – Gimnasio: “Más confianza gracias a reseñas.”</text>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+{
+  "name": "Agencia Hiperlocal",
+  "short_name": "Hiperlocal",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#0ea5e9",
+  "background_color": "#0b1220",
+  "icons": []
+}

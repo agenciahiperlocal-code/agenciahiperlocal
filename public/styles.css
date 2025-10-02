@@ -1,0 +1,27 @@
+/* Agencia Hiperlocal – Estilos básicos */
+:root{--bg:#0b1220;--fg:#e5e7eb;--brand:#22c55e;--accent:#0ea5e9;--muted:#94a3b8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Segoe UI, Roboto, Arial, sans-serif;color:#0f172a;background:#ffffff}
+header{background:#0b1220;color:var(--fg)}
+.container{max-width:1120px;margin:0 auto;padding:24px}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:24px;align-items:center;padding:40px 0}
+.hero h1{font-size:40px;margin:0 0 8px}
+.hero p{color:var(--muted);font-size:18px;margin:0 0 16px}
+.btn{display:inline-block;background:linear-gradient(90deg,var(--accent),var(--brand));color:#fff;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700}
+nav{display:flex;gap:16px;align-items:center}
+nav a{color:#cbd5e1;text-decoration:none}
+nav a:hover{color:#fff}
+section{padding:56px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{border:1px solid #e5e7eb;border-radius:12px;padding:16px}
+.pricing{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.price{border:2px solid #e5e7eb;border-radius:14px;padding:20px}
+.price h3{margin:0 0 8px}
+ul{padding-left:18px}
+footer{background:#0b1220;color:#94a3b8;padding:24px 0}
+.small{font-size:14px;color:#64748b}
+img.responsive{max-width:100%;height:auto;border-radius:12px}
+.badge{background:#e2fbe8;color:#065f46;border-radius:999px;padding:6px 10px;font-size:12px;font-weight:700}
+hr{border:none;border-top:1px solid #e5e7eb;margin:24px 0}
+.tag{color:#0369a1;font-weight:600}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.hero img{order:-1}}
